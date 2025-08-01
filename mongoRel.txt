@@ -1,0 +1,5 @@
+Mongo Relationships
+
+First we will study the SQL Relationships then we will relate and study the mogo Relationships.
+
+
